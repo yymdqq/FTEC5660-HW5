@@ -145,11 +145,12 @@ A predictive 20-minute optimization budget reserves time for final testing. It d
 
 Round 0 is the baseline, not an optimization round. The following values reproduce the supplied final run log.
 
-Round	Learn¹	Candidate check	Best check	Retained	Calls
-0: baseline	—	56.0%	56.0%	Baseline	100
-1	56.2%	91.0%	91.0%	Yes	281
-2	96.2%	99.0%	99.0%	Yes	462
-3	98.8%	100.0%	100.0%	Yes	643
+| Round | Learn¹ | Candidate check | Best check | Retained | Calls |
+| --- | --- | --- | --- | --- | --- |
+| 0: baseline | — | 56.0% | 56.0% | Baseline | 100 |
+| 1 | 56.2% | 91.0% | 91.0% | Yes | 281 |
+| 2 | 96.2% | 99.0% | 99.0% | Yes | 462 |
+| 3 | 98.8% | 100.0% | 100.0% | Yes | 643 |
 
 Learn is evaluated before the round’s revision; candidate check is evaluated after it. Thus, third-round learn accuracy of 98.8% and candidate check accuracy of 100% refer to different versions and datasets.
 
@@ -159,13 +160,14 @@ Figure 2. Best retained check accuracy by round; 0 denotes the baseline.
 
 Check accuracy rose from 56.0% to 100.0%, an improvement of 44 percentage points. All three candidates were retained, and the loop stopped after round 3 because the check score reached 100%.
 
-Metric	Final result
-Public test correct	100/100
-Public test accuracy	100.0%
-improve() model calls	643
-improve() input tokens	716,996
-improve() output tokens	303,420
-Total reported runtime, including test	Approximately 3.5 minutes
+| Metric | Final result |
+| --- | --- |
+| Public test correct | 100/100 |
+| Public test accuracy | 100.0% |
+| `improve()` model calls | 643 |
+| `improve()` input tokens | 716,996 |
+| `improve()` output tokens | 303,420 |
+| Total reported runtime, including test | Approximately 3.5 minutes |
 
 Observed improve calls:  100 + 3 × (80 + 1 + 100) = 643
 
